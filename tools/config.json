@@ -1,0 +1,33 @@
+{
+ "n": 4881,
+ "name": "Capsule Wardrobe Organizer",
+ "function": "capsule wardrobe organizer with cards, collections, records and shared responsibilities",
+ "palette": "#ffadad",
+ "layout": "vitrine",
+ "port": 48810,
+ "defaults": [
+  28.0,
+  7.0,
+  2.0,
+  7.0
+ ],
+ "result": [
+  21.0,
+  3.0,
+  21.0,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (capsule wardrobe pieces)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"26\" y=\"26\" width=\"30\" height=\"30\" rx=\"8\" fill=\"none\" stroke=\"#ffadad\" stroke-width=\"6\"/><rect x=\"64\" y=\"26\" width=\"30\" height=\"30\" rx=\"8\" fill=\"#ffadad\"/><rect x=\"26\" y=\"64\" width=\"30\" height=\"30\" rx=\"8\" fill=\"#ffadad\" opacity=\"0.55\"/><rect x=\"64\" y=\"64\" width=\"30\" height=\"30\" rx=\"8\" fill=\"none\" stroke=\"#ffadad\" stroke-width=\"6\"/></svg>"
+}
