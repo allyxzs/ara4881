@@ -1,0 +1,10 @@
+name: ara4881
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Capsule Wardrobe Organizer — capsule wardrobe organizer with cards, collections, records and shared responsibilities (ARA 4881, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4881:
+    main: src/main.cr
